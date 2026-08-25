@@ -1,0 +1,9 @@
+node_modules/
+vendor/
+dist/
+.angular/
+.env
+*.log
+*.sqlite
+.DS_Store
+Thumbs.db
